@@ -1,0 +1,11 @@
+{
+  "max_level": 5,
+  "power_multiplier_per_level": 0.22,
+  "abilities": {
+    "energy_blast": {"energy_cost": 16, "cooldown_seconds": 1.1, "input": "ability_blast"},
+    "energy_wave": {"energy_cost": 27, "cooldown_seconds": 5.0, "input": "ability_wave"},
+    "lightning_dash": {"energy_cost": 12, "cooldown_seconds": 1.25, "input": "dash"},
+    "shadow_clone": {"energy_cost": 32, "cooldown_seconds": 8.0, "input": "ability_clone"},
+    "ultimate_explosion": {"energy_cost": 65, "cooldown_seconds": 18.0, "input": "ability_ultimate"}
+  }
+}

@@ -1,0 +1,41 @@
+config_version=5
+
+[application]
+config/name="Neon Ronin"
+run/main_scene="res://Scenes/Loading.tscn"
+config/description="Original offline 2D arena action game"
+config/version="1.0.0"
+config/icon="res://Assets/neon_ronin_icon.png"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+SaveSystem="*res://Scripts/SaveSystem.gd"
+AudioManager="*res://Scripts/AudioManager.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.025, 0.035, 0.09, 1)
+
+[input]
+move_left={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":65),Object(InputEventKey,"physical_keycode":16777231)]}
+move_right={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":68),Object(InputEventKey,"physical_keycode":16777233)]
+run={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":4194325)]}
+jump={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":87),Object(InputEventKey,"physical_keycode":16777232)]}
+attack={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":32)]}
+special={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":81)]}
+dash={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":4194326)]}
+ability_blast={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":69)]}
+ability_wave={"deadzone":0.2,"events":[]}
+ability_clone={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":67)]}
+ability_ultimate={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":82)]}
