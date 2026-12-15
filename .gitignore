@@ -1,0 +1,15 @@
+# Godot generated files
+.godot/
+.import/
+
+# Android build outputs and local export/signing configuration
+/build/
+/export_presets.cfg
+*.keystore
+*.jks
+*.p12
+*.pem
+*.der
+
+__pycache__/
+*.py[cod]

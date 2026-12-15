@@ -1,0 +1,5 @@
+# Player controls
+
+`MobileControls.gd` draws responsive touch regions for movement, jump, attack, lightning dash, and the four selectable ability buttons (Blast, Wave, Clone, Ultimate). Each screen-touch finger is captured by its button through release; separate finger IDs and per-action reference counts support simultaneous taps and prevent one finger releasing another finger's held direction. Combat actions are press-edge inputs; holding a finger does not repeatedly fire them. Ability and dash cooldown readouts appear on their buttons.
+
+Controls scale their hit areas from the shorter viewport dimension and remain anchored to the bottom corners in landscape. Hold either movement button for 0.28 seconds to run. Keyboard: A/D or arrows move, Shift runs, W/Up jumps, Space attacks, Q casts Wave, E casts Blast, C casts Clone, R casts Ultimate, and Alt activates Lightning Dash.

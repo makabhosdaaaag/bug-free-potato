@@ -1,0 +1,8 @@
+{
+  "id": "neon_circuit",
+  "display_name": "Neon Circuit",
+  "logical_size": [1280, 720],
+  "floor_y": 630,
+  "boss_wave_interval": 5,
+  "offline": true
+}
